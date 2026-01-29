@@ -23,7 +23,7 @@ switch (roleName.trim().toLowerCase()) {
         balance = +prompt("Nhap so du tai khoan");
         cardStatus = prompt("Nhap trang thai the thu vien(Nhập true nếu đang hoạt động, hoặc để rỗng/nhập khác để coi như bị khóa)");
         exprirationDate =+prompt("Nhap so ngay qua han tra sach");
-            if(userName && balance>=0 && cardStatus===true){
+            if(userName && balance>=0 && cardStatus==="true"){
                 console.log("ĐƯỢC PHÉP MƯỢN SÁCH"); 
                 resultBorrow="ĐƯỢC PHÉP MƯỢN SÁCH";
                 if(exprirationDate===0){
@@ -73,7 +73,7 @@ console.log(`
 
             Kết quả mượn: ${resultBorrow}   
 
-            Tình trạng trả sách: ${exprirationDate===0?console.log("Bạn đã trả đúng hạn"):console.log(`Quá hạn: ${exprirationDate} ngày`)}
+            Tình trạng trả sách: ${exprirationDate===0?"Bạn đã trả đúng hạn":`Quá hạn: ${exprirationDate} ngày`}
 
             Tiền phạt: ${totalPrice} VNĐ  
 
